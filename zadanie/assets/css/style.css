@@ -1,0 +1,69 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    margin: 20px;
+    padding: 0;
+}
+.container {
+    max-width: 1200px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+h1, h2 {
+    color: #333;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+th {
+    background: #007bff;
+    color: white;
+}
+tr:nth-child(even) {
+    background: #f9f9f9;
+}
+input, select, textarea, button {
+    padding: 8px;
+    margin: 5px 0;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    width: 100%;
+    box-sizing: border-box;
+}
+button {
+    background: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+    width: auto;
+}
+button:hover {
+    background: #0056b3;
+}
+.btn-small {
+    padding: 5px 10px;
+    margin: 2px;
+    font-size: 12px;
+}
+.status-new { background: #ffc107; }
+.status-assigned { background: #17a2b8; }
+.status-in_progress { background: #007bff; }
+.status-done { background: #28a745; }
+.status-canceled { background: #dc3545; }
+.logout {
+    float: right;
+    background: #dc3545;
+}
+.logout:hover {
+    background: #c82333;
+}
